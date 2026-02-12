@@ -5,7 +5,6 @@ def printset(s):
         print(f"{i}: '{elem}'")
 
 def get_valid_input(prompt):
-    """Проверяет, что ввод не пустой."""
     while True:
         user_input = input(prompt)
         if user_input.strip():
