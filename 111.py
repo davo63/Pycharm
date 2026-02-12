@@ -1,7 +1,7 @@
-import string
+import stringЫ
 def printset(s):
-    s_list = sorted(list(s))
-    for i, elem in enumerate(s_list, start=1):
+    sorted_list = sorted(list(s))
+    for i, elem in enumerate(sorted_list, start=1):
         print(f"{i}: '{elem}'")
 
 def get_valid_input(prompt):
@@ -14,14 +14,14 @@ def get_valid_input(prompt):
 
 def task1():
     print("\n--- Задание 1 ---")
-    sequence = get_valid_input("Введите непустую последовательность символов: ")
-    arithmetic_ops = {'+', '-', '*', '/', '%', '^'}
+    input_text = get_valid_input("Введите непустую последовательность символов: ")
+    znaki = {'+', '-', '*', '/', '%', '^'}
 
     result_set = set()
-    for char in sequence:
+    for char in input_text:
         if '5' <= char <= '9':
             result_set.add(char)
-        elif char in arithmetic_ops:
+        elif char in znaki:
             result_set.add(char)
 
     if result_set:
@@ -33,9 +33,7 @@ def task1():
 def task2():
     print("\n--- Задание 2 ---")
     user_string = get_valid_input("Введите строку: ")
-
     punctuation_set = set(string.punctuation)
-
     user_chars = set(user_string)
 
     if user_chars.issubset(punctuation_set):
